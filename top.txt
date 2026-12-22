@@ -1,4 +1,4 @@
-ipw1	8050	2489	1797972612	20809	149
+ipw1	8050	2489	1797973213	20809	150
 ღηιтяσღ	199941068	6706618	50	63	55	15	0
 NightOwll	110620646	3514855	50	63	56	13	8828413
 Ch3rryS0da	78985173	3054527	50	63	49	11	0
@@ -49,13 +49,13 @@ crabflakes	10700650	885206	50	63	45	3	0
 	DivineOne	91411
 	Action_Jackson13 72b7	91281
 	Sunshine furry	73834
+	ChronicAxis	67533
 	໒Puff Pawz ྀི১	59431
 	いこネキ	57361
 	ʚ D0llparts ɞৎ୭	55769
+	ShadowOfDuality	52027
 	Lovealways37	46756
 	Sladkaya69	44843
 	Jaeger212	40840
 	braydon․936852 db57	40423
-	ExCal Sonic19	37997
-	JoykillKitty	36407
-	dargerog	35372
+	shadygod~wolf	38639
