@@ -1,4 +1,4 @@
-ipw1	7977	2472	1797925212	20809	33
+ipw1	7980	2474	1797925812	20809	39
 ღηιтяσღ	199941068	6706618	50	63	55	15	0
 NightOwll	107115039	3470448	50	63	56	13	5406806
 Ch3rryS0da	78985173	3054527	50	63	49	11	0
@@ -30,15 +30,18 @@ Xeri_	16316599	938315	50	63	45	5	0
 ･｡˸∗Star∗˸｡･	16171706	1286424	50	62	44	3	0
 Neykka	15495213	906208	50	63	45	5	0
 Lighty_417	14166310	1248238	50	63	42	5	0
+TyrλnnoWright	13355158	872690	50	63	45	5	903
 Nonphixion	13231170	858145	50	63	44	5	0
-TyrλnnoWright	13057528	858347	50	63	44	5	0
 HonestAngelJess	12561802	869327	50	63	47	5	0
 pirmin6	12189420	1131535	50	63	44	3	0
 evening prayers	12157050	942080	50	63	49	4	0
 Panchi Lee	11965754	1069079	50	63	38	3	0
 crabflakes	10700650	885206	50	63	45	3	0
+	RosesSoul	135276
 	Yukio_Okami	106546
+	DivineOne	68462
 	໒Puff Pawz ྀི১	59431
+	ExCal Sonic19	37997
 	Madison Tea	21170
 	Syreian	7382
 	BigOlMoth	6589
@@ -46,17 +49,13 @@ crabflakes	10700650	885206	50	63	45	3	0
 	mocha the husky	1986
 	≺Sigurd~Hokori≻	1511
 	benny․ares fb71	1417
+	FeltPaws	1233
 	୨Ｈ４Ｚ４ＲＤ_Ｓ１ＧＮ୧	1218
 	Hollow Hades	1200
 	KiLLer'	438
 	¿Strange_Figure	311
+	~Satoko~	264
 	Rosetta silver	170
 	Ryryヅ	150
 	8X0cTof1sh	105
 	shadygod~wolf	88
-	Th3SiLlY3sT	80
-	AphxTwnk	48
-	Sky_blue2026	46
-	ΩƤŘØΜ€ŦĦ€ΔŇΩ	40
-	AtommikuMofu	28
-	Riverrº_º	11
