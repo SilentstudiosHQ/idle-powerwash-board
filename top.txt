@@ -1,4 +1,4 @@
-ipw1	8150	2509	1798006812	20810	103
+ipw1	8150	2512	1798007421	20810	103
 ღηιтяσღ	199974021	6707655	50	63	55	15	4175
 NightOwll	116177317	3615237	50	63	56	14	4455132
 Ch3rryS0da	78985173	3054527	50	63	49	11	0
@@ -41,22 +41,23 @@ crabflakes	10700650	885206	50	63	45	3	0
 	tallarean	204113
 	CrushingIntuiti	189290
 	֍ღLavenderღ֍	167827
+	Redbluigi-Ball	150776
 	ut-drawer	145508
+	gogo86	145295
 	VoidRaptorian	129715
 	Papa-Astro	90596
 	Proxy Rando	80619
-	gogo86	68070
 	TeaganTheOne	64575
 	FaithChan	61837
+	Ap0ll0_St4r	56033
 	Arialsta	54129
 	˖ｍｅｗｋｎｏｗｓ˖	53437
 	Nora Valkerie ≺3 5ccf	49867
-	Redbluigi-Ball	43802
+	~Atlas_or_Lune~	47316
 	Omni-Core	43617
 	Mr GrimRose	41604
 	Kreedingz	41433
 	Echowolf_27	41115
 	Vin1414	40818
-	Justinprogamer8	33663
-	Vampire Miku	32968
-	Ｍ．Ｗｒａｔｈ	26314
+	Zer0_g	38314
+	JayShayLove	36027
