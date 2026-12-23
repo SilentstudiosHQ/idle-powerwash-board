@@ -1,4 +1,4 @@
-ipw1	8156	2512	1798008612	20810	109
+ipw1	8162	2513	1798009212	20810	110
 ღηιтяσღ	199974021	6707655	50	63	55	15	4175
 NightOwll	116177317	3615237	50	63	56	14	4455132
 Ch3rryS0da	78985173	3054527	50	63	49	11	0
@@ -47,17 +47,17 @@ crabflakes	10700650	885206	50	63	45	3	0
 	VoidRaptorian	129715
 	Papa-Astro	90596
 	Proxy Rando	80619
-	Zer0_g	69565
+	Echowolf_27	73981
+	Zer0_g	72248
 	TeaganTheOne	64575
 	FaithChan	61837
 	Ap0ll0_St4r	56033
 	Arialsta	54129
 	˖ｍｅｗｋｎｏｗｓ˖	53437
+	Luna_snowflake	51685
 	Nora Valkerie ≺3 5ccf	49867
 	~Atlas_or_Lune~	47316
 	Omni-Core	43617
 	Mr GrimRose	41604
 	Kreedingz	41433
-	Echowolf_27	41115
 	Vin1414	40818
-	JayShayLove	36027
