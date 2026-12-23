@@ -1,4 +1,4 @@
-ipw1	8169	2513	1798011015	20810	115
+ipw1	8170	2514	1798011613	20810	118
 ღηιтяσღ	200154760	6710874	50	63	55	15	159203
 NightOwll	116177317	3615237	50	63	56	14	4455132
 Ch3rryS0da	78985173	3054527	50	63	49	11	0
@@ -41,11 +41,14 @@ crabflakes	10700650	885206	50	63	45	3	0
 	Redbluigi-Ball	260853
 	tallarean	204113
 	CrushingIntuiti	189290
+	RɅPHɅEL	188560
+	EvieJeeee	168819
 	֍ღLavenderღ֍	167827
 	ut-drawer	145508
 	gogo86	145295
 	VoidRaptorian	129715
 	Junaraka9ka9	123266
+	~LostLilMothy~	110892
 	Papa-Astro	90596
 	Proxy Rando	80619
 	Echowolf_27	73981
@@ -57,6 +60,3 @@ crabflakes	10700650	885206	50	63	45	3	0
 	˖ｍｅｗｋｎｏｗｓ˖	53437
 	Luna_snowflake	51685
 	Nora Valkerie ≺3 5ccf	49867
-	~Atlas_or_Lune~	47316
-	Omni-Core	43617
-	Mr GrimRose	41604
