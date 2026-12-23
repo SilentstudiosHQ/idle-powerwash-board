@@ -1,6 +1,6 @@
-ipw1	8092	2501	1797990612	20810	35
+ipw1	8095	2501	1797991212	20810	37
 ღηιтяσღ	199941068	6706618	50	63	55	15	0
-NightOwll	112104625	3538530	50	63	56	14	498440
+NightOwll	114644645	3576319	50	63	56	14	3007460
 Ch3rryS0da	78985173	3054527	50	63	49	11	0
 AKI․_․	72813489	2831093	50	63	53	11	0
 ホヌホヌ	66400091	2690972	50	63	51	11	0
@@ -42,20 +42,20 @@ crabflakes	10700650	885206	50	63	45	3	0
 	VoidRaptorian	129715
 	Papa-Astro	90596
 	TeaganTheOne	64575
+	˖ｍｅｗｋｎｏｗｓ˖	53437
 	Nora Valkerie ≺3 5ccf	49867
+	Vin1414	40818
 	Vampire Miku	32968
 	Ｍ．Ｗｒａｔｈ	26314
+	kit6949 b19f	20949
 	morohse	2800
 	Ben Miyanaga	2192
 	ẞøxy ßøø	1491
 	Queen Essy	1401
 	Justinprogamer8	1222
-	Vin1414	1052
 	「sᴛᴀʀ-sᴛʀᴜᴄᴋ」	896
 	BigOlMoth	876
 	FaithChan	693
 	Defiant5	452
-	kit6949 b19f	285
+	Yonaru	159
 	Clown4Round	154
-	manglekid2100th	150
-	Lionmate	122
