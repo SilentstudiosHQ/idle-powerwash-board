@@ -1,4 +1,4 @@
-ipw1	8302	2540	1798079412	20811	31
+ipw1	8305	2540	1798080010	20811	34
 ღηιтяσღ	202135812	6756397	50	63	55	15	0
 NightOwll	130269306	3846608	50	63	56	14	3739972
 Ch3rryS0da	78985173	3054527	50	63	49	11	0
@@ -37,7 +37,9 @@ evening prayers	12157050	942080	50	63	49	4	0
 crabflakes	10700650	885206	50	63	45	3	0
 	Executerx	693643
 	jackstout78	54951
+	Krulixxa	47445
 	˖ｍｅｗｋｎｏｗｓ˖	44309
+	xXpuppyyyXx	36287
 	১UNDEADSYSTEM১	24097
 	Duman3 f80f	3810
 	__Leila_	2176
@@ -48,10 +50,8 @@ crabflakes	10700650	885206	50	63	45	3	0
 	FireFoxHound	616
 	IsaTheEngie	258
 	Autumn Fall	213
-	xXpuppyyyXx	187
 	Suuスライム	178
 	kuiytz	152
 	SpookyVibez	72
 	Bloodrayne8	45
 	MOmoden	32
-	Assassin727	16
