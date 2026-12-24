@@ -1,6 +1,6 @@
-ipw1	8294	2539	1798075824	20811	17
+ipw1	8296	2539	1798076413	20811	21
 ღηιтяσღ	202135812	6756397	50	63	55	15	0
-NightOwll	126217959	3791052	50	63	56	14	0
+NightOwll	126265786	3793246	50	63	56	14	17527
 Ch3rryS0da	78985173	3054527	50	63	49	11	0
 AKI․_․	72813489	2831093	50	63	53	11	0
 ホヌホヌ	66400091	2690972	50	63	51	11	0
@@ -36,16 +36,19 @@ pirmin6	12473071	1152049	50	63	44	3	0
 evening prayers	12157050	942080	50	63	49	4	0
 crabflakes	10700650	885206	50	63	45	3	0
 	Executerx	280582
-	১UNDEADSYSTEM১	14982
-	˖ｍｅｗｋｎｏｗｓ˖	13954
+	˖ｍｅｗｋｎｏｗｓ˖	44309
+	১UNDEADSYSTEM১	24097
 	Duman3 f80f	3810
 	__Leila_	2176
 	Bonfieeee	1406
 	Fluffyfinch36	1236
 	kuiytz	152
+	jackstout78	56
 	Bloodrayne8	45
 	Assassin727	16
+	DeadDraco	16
 	~~R1V3R~~	12
 	tАinted	12
+	GlacialTiger_lily a636	12
 	ও ᴅᴇʀᴇᴋ ᴠɪɴᴄᴇɴᴛ	5
 	dialgaisop	4
