@@ -1,5 +1,5 @@
-ipw1	8438	2566	1798162212	20812	25
-ღηιтяσღ	209273084	6833512	50	63	55	15	2770181
+ipw1	8438	2566	1798162811	20812	26
+ღηιтяσღ	210404681	6849075	50	63	55	15	3878278
 NightOwll	135485213	3950258	50	63	56	15	1477727
 Ch3rryS0da	78985173	3054527	50	63	49	11	0
 AKI․_․	72813489	2831093	50	63	53	11	0
@@ -39,16 +39,17 @@ crabflakes	10814380	897448	50	63	45	4	0
 	N0TFizzyVampire	106937
 	Mossy_VA	89198
 	That_Roach	59876
+	Kikums	39470
+	Skunkite	36510
+	ムっさん	19923
 	Cyote 0cdb	15235
-	Skunkite	8069
-	Kikums	6281
 	Trash Bunneh	3213
 	namicolo	2149
+	Kharlis	1097
 	DulcieDeLeche	981
 	whoknows72	955
 	º E º	465
 	Cloudyautistic	345
-	ムっさん	267
 	Leon's Bottom	30
 	TEX Express	13
 	MR SOULX	10
@@ -56,4 +57,3 @@ crabflakes	10814380	897448	50	63	45	4	0
 	HillyWall358776 de78	8
 	MoreauFamily360 9f0b	8
 	Fallen_silent 1	5
-	z0ne1	4
