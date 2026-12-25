@@ -1,4 +1,4 @@
-ipw1	8527	2582	1798180827	20812	108
+ipw1	8529	2584	1798181410	20812	113
 ღηιтяσღ	219072508	6943548	50	63	55	15	12371710
 NightOwll	135495407	3951174	50	63	56	15	1487921
 Ch3rryS0da	78985173	3054527	50	63	49	11	0
@@ -43,7 +43,9 @@ crabflakes	10814380	897448	50	63	45	4	0
 	N0TFizzyVampire	106937
 	Kennypennyy323	91284
 	Mossy_VA	89198
+	8EaglEEyE8	85724
 	DarkoStars304	83864
+	Simply Lost	63181
 	That_Roach	59876
 	Theodoreiseepy	59087
 	flightlesstrash	48919
@@ -51,10 +53,8 @@ crabflakes	10814380	897448	50	63	45	4	0
 	heavenlyfather°	45170
 	John Grace 4th	44885
 	¥Ghost~Rider¥	42027
+	Kitty_Kat1590	40280
 	Kikums	39470
 	CutieC13	38703
 	Skunkite	36510
-	Z4N3 PROGEN	34853
-	Leon's Bottom	32707
-	avaloscc	32410
-	one_weird_bird	30548
+	LuzDeaf	35500
