@@ -1,4 +1,4 @@
-ipw1	8614	2599	1798248010	20813	21	3	105710	91	31884883	0
+ipw1	8614	2599	1798248610	20813	23	3	105710	96	32296486	0
 ღηιтяσღ	226574673	7044789	50	63	55	16	0	50	0
 NightOwll	135495407	3951174	50	63	56	15	0	50	0
 Ch3rryS0da	78985173	3054527	50	63	49	11	0	50	0
@@ -38,16 +38,18 @@ crabflakes	10814380	897448	50	63	45	4	0	50	0
 	_Miss_Bunny_	64836
 	NekoKenny1223	58236
 	ghostgamer712	18250
+	Mothman29 9d75	13228
+	Papa-Astro	12818
 	The_Subuwu	11419
 	MilkySpyder	5693
 	buwooo	4721
+	basilwrld76o 024e	2284
 	VoidRaptorian	2031
 	AʟʟᴇɴHᴜɪᴛᴢɪʟ	570
-	Papa-Astro	512
 	rikia_	478
+	Star Dopplr	459
 	Star_Bend	387
 	BazaGoBrazy	259
-	Mothman29 9d75	247
 	sᴏʀᴀ 橙	234
 	Isabella0322	214
 	Fatal_Bend	133
