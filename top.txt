@@ -1,4 +1,4 @@
-ipw1	9347	2711	1798597224	20817	27	3	105711	323	247689640	225372752
+ipw1	9351	2711	1798597812	20817	31	3	105711	328	247895085	225372752
 ღηιтяσღ	244855207	7341405	50	98	63	17	0	100	218
 NightOwll	181721955	4556315	50	99	79	16	0	100	294
 SMSNick1	88951915	3562164	50	99	68	13	0	97	227
@@ -49,13 +49,17 @@ manglekid2100th	4134273	297753	50	97	25	1	0	62	56
 	KittyBluefire	47534
 	MΛЯIPӨƧΛ	38988
 	Sail0rSteve	24385
+	bisquedoll ୨୧	7711
+	ᴋᴀʟɪsᴏᴋxx ୨୧	5682
 	Queen Essy	2900
 	どすこいコンドル	2852
 	creatorSAMS	2420
 	OVERTOWN	1542
+	Luin the wolf	1214
 	・~wheatley~・	1100
 	Glam_Sunny	1070
 	BigOlMoth	1067
+	dazeyzen	960
 	MarieBonez	312
 	§-§tim§-§	290
 	LoomFrom-87	264
@@ -63,9 +67,6 @@ manglekid2100th	4134273	297753	50	97	25	1	0	62	56
 	oma_ome	180
 	slammed_mysxic 6eed	95
 	Akumachild	78
-	bisquedoll ୨୧	70
-	AlexTheBoy1234	51
-	ᴋᴀʟɪsᴏᴋxx ୨୧	39
 	w	NightOwll	38327144	473307	4556315
 	w	SMSNick1	24842605	319063	3562164
 	w	Emz89	9615786	219331	3117573
